@@ -71,11 +71,19 @@
     <Content Include="App_Data\EventOperations_log.ldf">
       <DependentUpon>EventOperations.mdf</DependentUpon>
     </Content>
+    <Content Include="CrewInfo.aspx" />
     <Content Include="CrewManagement.aspx" />
     <Content Include="Global.asax" />
     <Content Include="Web.config" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="CrewInfo.aspx.cs">
+      <DependentUpon>CrewInfo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="CrewInfo.aspx.designer.cs">
+      <DependentUpon>CrewInfo.aspx</DependentUpon>
+    </Compile>
     <Compile Include="CrewManagement.aspx.cs">
       <DependentUpon>CrewManagement.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -90,6 +98,8 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
+    <None Include="Properties\PublishProfiles\site123523-WebDeploy.pubxml" />
+    <None Include="Properties\PublishProfiles\site123523-WebDeploy1.pubxml" />
     <None Include="Web.Debug.config">
       <DependentUpon>Web.config</DependentUpon>
     </None>
